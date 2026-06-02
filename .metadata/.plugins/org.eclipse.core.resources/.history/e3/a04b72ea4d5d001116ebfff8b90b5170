@@ -1,0 +1,5 @@
+package com.reservas.sistema_reservas.entity;
+
+public class EstadoReserva {
+
+}
